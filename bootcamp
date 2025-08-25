@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Agency</title>
+  <!-- Lottie animation library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.7.4/lottie.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d1117;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(90deg, #1f3c88, #182848);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00d9ff;
+    }
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 90vh;
+      background: linear-gradient(135deg, #141e30, #243b55);
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background: #00d9ff;
+      border: none;
+      color: #000;
+      padding: 0.75rem 1.5rem;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #00b5d4;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .service-card {
+      background: #161b22;
+      padding: 2rem;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    .animation-box {
+      width: 200px;
+      height: 200px;
+      margin: 0 auto 1rem auto;
+    }
+    footer {
+      background: #111;
+      padding: 2rem;
+      text-align: center;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AI Agency</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div id="hero-animation" class="animation-box"></div>
+    <h2>Building the Future with AI</h2>
+    <p>We create intelligent systems, chatbots, voice assistants, and full-stack applications to power businesses of tomorrow.</p>
+    <button class="btn">Book a Free Consultation</button>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <div id="ai-systems" class="animation-box"></div>
+        <h3>AI Systems Development</h3>
+        <p>End-to-end AI-powered solutions tailored to your business needs.</p>
+      </div>
+      <div class="service-card">
+        <div id="chatbots" class="animation-box"></div>
+        <h3>AI Chatbots</h3>
+        <p>Conversational agents that deliver real-time customer engagement.</p>
+      </div>
+      <div class="service-card">
+        <div id="voice" class="animation-box"></div>
+        <h3>Voice Assistants</h3>
+        <p>Smart assistants integrated with your products and services.</p>
+      </div>
+      <div class="service-card">
+        <div id="workflow" class="animation-box"></div>
+        <h3>Workflow Automations</h3>
+        <p>Automating repetitive processes with intelligent workflows.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are a team of innovators, engineers, and strategists with a mission to democratize AI for every industry. With years of expertise in full-stack development and machine intelligence, we help businesses adapt to the future.</p>
+  </section>
+
+  <!-- Case Studies -->
+  <section id="case-studies">
+    <h2>Case Studies</h2>
+    <p>Explore how we’ve transformed businesses with AI-powered solutions. (Case studies to be added.)</p>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>Insights & Blog</h2>
+    <p>Stay updated with the latest trends in AI, automation, and digital transformation.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@aiagency.com | Phone: +1 (555) 123-4567</p>
+    <p>Or fill out our consultation form on the website.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 AI Agency. All rights reserved.</p>
+  </footer>
+
+  <!-- Lottie Animations -->
+  <script>
+    function loadAnimation(containerId, animationData) {
+      lottie.loadAnimation({
+        container: document.getElementById(containerId),
+        renderer: 'svg',
+        loop: true,
+        autoplay: true,
+        animationData: animationData
+      });
+    }
+
+    // Sample JSON animation (spinning circle)
+    const sampleAnimation = {
+      v: "5.7.4",
+      fr: 30,
+      ip: 0,
+      op: 60,
+      w: 500,
+      h: 500,
+      nm: "circle-spin",
+      ddd: 0,
+      assets: [],
+      layers: [
+        {
+          ddd: 0,
+          ind: 1,
+          ty: 4,
+          nm: "circle",
+          sr: 1,
+          ks: {
+            o: {a: 0, k: 100},
+            r: {a: 1, k: [{t: 0, s: 0}, {t: 60, s: 360}]},
+            p: {a: 0, k: [250, 250, 0]},
+            a: {a: 0, k: [0, 0, 0]},
+            s: {a: 0, k: [100, 100, 100]}
+          },
+          shapes: [
+            {ty: "el", p: {a: 0, k: [0,0]}, s: {a: 0, k: [200,200]}},
+            {ty: "fl", c: {a: 0, k: [0.2,0.6,1,1]}}
+          ]
+        }
+      ]
+    };
+
+    // Load animations for all sections
+    loadAnimation("hero-animation", sampleAnimation);
+    loadAnimation("ai-systems", sampleAnimation);
+    loadAnimation("chatbots", sampleAnimation);
+    loadAnimation("voice", sampleAnimation);
+    loadAnimation("workflow", sampleAnimation);
+  </script>
+</body>
+</html>
